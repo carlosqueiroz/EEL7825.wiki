@@ -111,10 +111,36 @@ se teno poucos exempolos uso bootstrap para treinar a rede ( coloco varias verso
 
 
 
+CLASSIFICADOR POR CORRELAÇÃO (MATCHIN BY CORRELATION)
+
+coisas com formato parecido... onde está a letra D...em uma foto com A B C D....  faço correlação e divido pela energia, o pronto que der o maior valor é o objeto que eu quero...
+
+nao funciona em rotação e escalamento...
 
 
 
 
+posso casar com decisão...
+
+
+
+
+CLASSIFICADOR NÃO PARAMETRICO - FUNCIONA BEM -  PROBLEMAS QUE NAO TENHO IDEIA DA DISTRIBUICAO...
+CLASSIFICAÇÃO NÃO SUPERVISIONADA -
+pra funcionar tenho que saber o numero de classes...
+
+K - MEANS ( aprende por si só onte estão os prototipos) - problemas 
+
+sei o numero de classe ( 2 tipos de objetos, 3 tipos... etc..
+
+suponho que tenho dois descritores ( que separam bem) ...
+
+neste problema eu nao uso um especialista ( não tenho como treinar)  - jogo valores aleatorios  no espaço  e vejo quais sao os valores proximos...  processo interativo... o prototipo converge para o centroide da classe mais proxima...
+
+posso usar junto processo de decisão....
+
+
+SVM - outra tecnica onde separa duas classes por um vetor  ( não é superior a rede neural em alguns) muitos dados não funciona direito... eu nao uso o centroid uso a borda pra tomar decisam parece com o conceito de distancia....
 
 
 

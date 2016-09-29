@@ -35,7 +35,7 @@ como comparo = conceito de distancia
 - classificador de minima distancia (minimum distance classifier)- Calcular centroid para cada classe (é o ponto de referencia que eu uso para calcular o quanto o objeto desconhecido está longe um do outro)
 comparo a distancia euclidiana....
 X = padrao desconhecido
-Mj - classe...
+Mj - classe... ou prototipos....
 x = [w;l]
 mi=[media de toras altura, medias de todas largura]  = [4,3;1,3]
 mj = [media de toras altura, medias de todas largura]  = [1,4;5,3] 
@@ -49,12 +49,65 @@ acho a fronteira de decisão ( quando a função é igual a zero)
 
 função de desição =  se maior que zero pertence a uma classe sefor menor que zero pertence a outra. 
 
-técnica muito utilizada, porem não leva em consideração o espalhamento dos padrões.... (vejo a covariancia(correlação) entre os padrçoes proximos ( figura 12.6) se  dois padrões são próximos, eu adiciono um descritor para tentar resolver...
+técnica muito utilizada, porem não leva em consideração o espalhamento dos padrões.... (vejo a matriz covariancia(correlação) entre os padrçoes proximos ( figura 12.6) se  dois padrões são próximos, eu adiciono um descritor para tentar resolver...
 na teoria posso colocar infinitos descritores.... no mesmo padrão vejo o desvio padrão pra ver se ele está bom...
 
-
+se não diferenciar eu uso outro classificador...
 
 DESCRITORES DEVEM SER BONS SEPARADORES!!!!  SE PLOTAR NO R2 PLOTO E VEJO QUAIS SEPARAM MAIS OS PONTOS...
+
+
+
+
+CLASSIFICADOR BAESIANO - OPTIMUM STATISTICAL CLASSIFIERS
+qual é a perda que eu tenho se escolhi a classe k se era a j - calculo o risco....
+
+
+pra minimizar o riscto faço com o primeiro produto seja menor que o outro... P1<P2
+
+essa abordagem leva em conta a covariancia....
+se escolher a distribuição de densidade seja normal tiro o log para se livrar da exponensial uso os protoripos com a matrix de covariancia
+
+a desizão é mais inteligente para covariancia...
+
+probabilidade a priore ln P(w) = pego dos dados, exemplo a flor de lotus tem a maior folha ou tem a probabilidade de ter mais dela no mundo....
+
+vou ter um numero quando calculo...
+
+
+
+
+NAO POSSO MISTURAR TESTE COM TREINAMENTO
+
+não uso dados do treinamento no teste!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+separar dados de teste para treinamento!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+tenho que ter os dados rotulados!!!!!!
+
+....
+se não tiver a função bem definida eu uso rede neural.........
+
+neuronio é um produto interno  de peso com o valor de entrada....
+
+W = peso
+x= padrão de entrada
+
+consigo elaborar planos de decisão mais complexos...
+
+
+usar backpropagation...
+
+época == rodo o backpropagation até não mudar mais....
+
+não é legal pq ele adapta os pesos de forma que você não controla....
+
+
+consigo com ela generalizar conceitos...
+
+se teno poucos exempolos uso bootstrap para treinar a rede ( coloco varias versoes com ruido do meu dado e uso pra treinar...)
+
+
 
 
 
